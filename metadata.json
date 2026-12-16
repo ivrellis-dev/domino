@@ -1,0 +1,6 @@
+{
+  "name": "Domino Cascade XR",
+  "description": "A spatial tabletop domino physics game with drag-to-draw paths, challenge puzzles, procedural clack audio, and WebXR hand and controller support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
